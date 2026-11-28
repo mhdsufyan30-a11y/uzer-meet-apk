@@ -1,0 +1,6 @@
+{
+  "name": "UZER MEET",
+  "description": "Real-time video conferencing app with WebRTC audio/video calling, screen sharing, waiting rooms, host controls, and live meeting chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

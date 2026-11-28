@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">UZER MEET</string>
+    <string name="screen_share_channel_name">Screen Sharing</string>
+    <string name="screen_share_notification_title">UZER MEET is sharing your screen</string>
+    <string name="screen_share_notification_text">Live screen broadcast is active in your meeting.</string>
+    <string name="action_new_meeting">New meeting</string>
+    <string name="action_join_meeting">Join</string>
+    <string name="hint_meeting_code">Enter meeting code or link</string>
+</resources>
